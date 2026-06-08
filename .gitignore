@@ -1,0 +1,8 @@
+frontend/node_modules
+__pycache__
+.vscode
+.idea
+.DS_Store
+frontend/dist
+frontend/.env
+.env
